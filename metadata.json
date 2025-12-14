@@ -1,0 +1,7 @@
+{
+  "name": "Jackal Travel Agent",
+  "description": "A production-grade AI-powered travel booking platform specialized in safari adventures. Features an intelligent travel assistant, package comparison, and comprehensive admin dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
